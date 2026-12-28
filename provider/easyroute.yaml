@@ -1,0 +1,38 @@
+provider: easyroute
+label:
+  en_US: EasyRoute
+description:
+  en_US: One EasyRoute API key for supported text chat models from multiple providers.
+icon_small:
+  en_US: icon.png
+icon_large:
+  en_US: icon.png
+background: "#000000"
+help:
+  title:
+    en_US: Get your EasyRoute API key
+  url:
+    en_US: https://easyroute.space/en/docs
+supported_model_types:
+  - llm
+configurate_methods:
+  - predefined-model
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: EasyRoute API key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your EasyRoute API key
+models:
+  llm:
+    predefined:
+      - "models/llm/*.yaml"
+    position: "models/llm/_position.yaml"
+extra:
+  python:
+    provider_source: provider/easyroute.py
+    model_sources:
+      - models/llm/llm.py
