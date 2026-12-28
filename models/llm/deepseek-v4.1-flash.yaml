@@ -1,0 +1,21 @@
+# Catalog snapshot 2026-12-27, standard/no-plan USD per 1M.
+model: deepseek-v4.1-flash
+label:
+  en_US: DeepSeek V4.1 Flash
+model_type: llm
+features: []
+model_properties:
+  mode: chat
+  context_size: 1048576
+parameter_rules:
+  - name: max_tokens
+    use_template: max_tokens
+    required: true
+    default: 1024
+    min: 1
+    max: 8192
+pricing:
+  input: '0.158349'
+  output: '0.633398'
+  unit: '0.000001'
+  currency: USD
